@@ -1,7 +1,7 @@
 <h1 align="center">EasyShop — Delivery Platform on AWS EKS</h1>
 
 <p align="center">
-  <img src="images/aws-main-logo-2025-orange-arrow-icon-1.png" alt="AWS" width="160" />
+  <img src="images/aws-main-logo-2025-orange-arrow-icon-1.png" alt="AWS" width="120" />
 </p>
 
 <p align="center">
